@@ -1,0 +1,9 @@
+Classifier,Accuracy,Sensitivity,Specificity,Precision
+Random forest (578 features),0.99,0.99,1.00,1.00
+Random forest (158 features),0.99,0.97,0.99,0.98
+SVM (RBF),0.98,0.96,0.99,0.97
+SVM (linear),0.81,0.39,1.00,0.98
+SVM (polynomial),0.97,0.96,0.98,0.96
+Naive Bayes,0.63,0.85,0.53,0.45
+XGBoost,0.99,0.98,0.99,0.98
+Neural network,0.79,0.68,0.84,0.66

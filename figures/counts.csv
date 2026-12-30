@@ -1,0 +1,4 @@
+Classifier,TN,FP,FN,TP
+Random forest (578 features),1097,2,7,490
+Random forest (158 features),1089,10,13,484
+Transformer,463,24,22,227
